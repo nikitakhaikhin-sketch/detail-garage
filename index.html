@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DETAIL GARAGE — студия автомобильного детейлинга. Полировка, химчистка, керамика и детейлинг-мойка.">
+  <title>DETAIL GARAGE — студия автомобильного детейлинга</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Шапка сайта и навигация -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="DETAIL GARAGE — на главную">DETAIL<span>GARAGE</span></a>
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-navigation">
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="main-nav" id="main-navigation" aria-label="Основная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#benefits">Преимущества</a>
+        <a href="#process">Этапы</a>
+        <a class="nav-booking" href="#booking">Записаться</a>
+      </nav>
+      <a class="button header-booking" href="#booking">Записаться <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Главный экран -->
+    <section class="hero" id="home">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow">Студия автомобильного детейлинга</p>
+          <h1>Профессиональный <span>уход за вашим</span> <span>автомобилем</span></h1>
+          <p class="hero-description">Полируем кузов, очищаем салон и защищаем покрытие от повседневного износа.</p>
+          <a class="button" href="#services">Выбрать услугу <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-visual">
+          <img src="images/studio-car.png" width="1536" height="1024" alt="Графитовый автомобиль в студии детейлинга">
+        </div>
+      </div>
+    </section>
+
+    <!-- Карточки услуг -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Услуги</h2>
+          <p>Итоговая стоимость зависит от размера автомобиля и объёма работ.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card">
+            <h3>Полировка кузова</h3>
+            <p>Убираем мелкие царапины и возвращаем покрытию ровный блеск.</p>
+            <div class="card-bottom">
+              <span class="price">от <strong>8 000 ₽</strong></span>
+              <button class="button button-outline service-booking" type="button" data-service="Полировка кузова">Записаться</button>
+            </div>
+          </article>
+          <article class="service-card">
+            <h3>Химчистка салона</h3>
+            <p>Очищаем обивку, пластик и труднодоступные места в салоне.</p>
+            <div class="card-bottom">
+              <span class="price">от <strong>6 000 ₽</strong></span>
+              <button class="button button-outline service-booking" type="button" data-service="Химчистка салона">Записаться</button>
+            </div>
+          </article>
+          <article class="service-card">
+            <h3>Керамическое покрытие</h3>
+            <p>Наносим защитный состав, чтобы кузов было проще поддерживать в чистоте.</p>
+            <div class="card-bottom">
+              <span class="price">от <strong>15 000 ₽</strong></span>
+              <button class="button button-outline service-booking" type="button" data-service="Керамическое покрытие">Записаться</button>
+            </div>
+          </article>
+          <article class="service-card">
+            <h3>Детейлинг-мойка</h3>
+            <p>Моем кузов и диски, уделяя внимание стыкам, эмблемам и решёткам.</p>
+            <div class="card-bottom">
+              <span class="price">от <strong>2 500 ₽</strong></span>
+              <button class="button button-outline service-booking" type="button" data-service="Детейлинг-мойка">Записаться</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="section benefits-section" id="benefits">
+      <div class="container benefits-layout">
+        <h2 class="benefits-title">Почему DETAIL GARAGE</h2>
+
+        <ul class="benefits-list" role="list">
+          <li class="benefit-item">
+            <h3>Профессиональное оборудование</h3>
+            <p>Контрольный свет помогает заметить мелкие царапины.</p>
+          </li>
+          <li class="benefit-item">
+            <h3>Качественные материалы</h3>
+            <p>Подбираем состав под лак, кожу или ткань.</p>
+          </li>
+          <li class="benefit-item">
+            <h3>Опытные специалисты</h3>
+            <p>После полировки проверяем блеск под лампой.</p>
+          </li>
+          <li class="benefit-item">
+            <h3>Индивидуальный подход</h3>
+            <p>Согласуем работы и цену заранее.</p>
+          </li>
+        </ul>
+
+        <img class="benefits-photo" src="images/paint-polishing.png" width="1536" height="1024" loading="lazy" alt="Мастер полирует капот орбитальной машинкой">
+      </div>
+    </section>
+
+    <!-- Этапы работы -->
+    <section class="section process-section" id="process">
+      <div class="container">
+        <div class="section-heading"><h2>Как мы работаем</h2></div>
+        <ol class="steps-grid" role="list">
+          <li class="step-card"><span class="step-number" aria-hidden="true">01</span><h3>Запись</h3><p>Выбираем услугу и удобное время.</p></li>
+          <li class="step-card"><span class="step-number" aria-hidden="true">02</span><h3>Осмотр автомобиля</h3><p>Проверяем состояние и согласуем объём работ.</p></li>
+          <li class="step-card"><span class="step-number" aria-hidden="true">03</span><h3>Выполнение работ</h3><p>Проводим выбранные процедуры и проверяем результат.</p></li>
+          <li class="step-card"><span class="step-number" aria-hidden="true">04</span><h3>Получение автомобиля</h3><p>Показываем результат и объясняем, как за ним ухаживать.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Форма записи -->
+    <section class="section booking-section" id="booking">
+      <div class="container booking-layout">
+        <div class="booking-copy">
+          <h2>Запись на детейлинг</h2>
+          <p>Выберите услугу и заполните форму.</p>
+        </div>
+        <form class="booking-form" id="booking-form" novalidate>
+          <div class="form-field">
+            <label for="customer-name">Имя</label>
+            <input id="customer-name" type="text" autocomplete="name" placeholder="Алексей" required>
+          </div>
+          <div class="form-field">
+            <label for="customer-phone">Номер телефона</label>
+            <input id="customer-phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 900 123-45-67" required>
+          </div>
+          <div class="form-field">
+            <label for="service-choice">Услуга</label>
+            <select id="service-choice" required>
+              <option value="">Выберите услугу</option>
+              <option value="Полировка кузова">Полировка кузова</option>
+              <option value="Химчистка салона">Химчистка салона</option>
+              <option value="Керамическое покрытие">Керамическое покрытие</option>
+              <option value="Детейлинг-мойка">Детейлинг-мойка</option>
+            </select>
+          </div>
+          <button class="button form-submit" type="submit">Проверить заполнение <span aria-hidden="true">↗</span></button>
+          <p class="form-message" id="form-message" role="status"></p>
+          <p class="form-disclaimer">Учебная форма. Данные не отправляются.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал с демонстрационными контактами -->
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <a class="brand" href="#home" aria-label="DETAIL GARAGE — наверх">DETAIL<span>GARAGE</span></a>
+      <div class="footer-info">
+        <strong>Контакты</strong>
+        <span>+7 (900) 000-00-00</span>
+        <span>hello@detail-garage.example</span>
+        <span>г. Москва, ул. Примерная, 10</span>
+      </div>
+      <div class="footer-info"><strong>Режим работы</strong><span>Ежедневно, 10:00–21:00</span></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>Учебный проект. Контакты демонстрационные.</p>
+      <a href="#home">Наверх <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
